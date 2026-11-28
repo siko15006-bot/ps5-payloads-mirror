@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-28 23:37 UTC
+- **pldmgr**: v0.6.3 -> v0.6.4 - 11.60: likely
+- **ps5upload**: v13.0.1 -> v13.0.4 - 11.60: unverified
+
 ## 2026-11-28 18:07 UTC
 - **ps5upload**: v12.6.46 -> v13.0.1 - 11.60: unverified
 
