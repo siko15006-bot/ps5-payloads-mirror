@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-11-29 16:08 UTC
+- **ps5-dump-forge**: v0.6.0 -> v0.6.1 - 11.60: unverified
+- **PS5Save**: v3 -> v4 - 11.60: unverified
+- **Kraken-Mount**: v0.4.2 -> v0.4.3 - 11.60: unverified
+
 ## 2026-11-29 06:53 UTC
 - **ps5upload**: v13.0.4 -> v13.0.6 - 11.60: unverified
 
