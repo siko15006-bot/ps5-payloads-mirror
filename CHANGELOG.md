@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-30 14:18 UTC
+- NEW **kstuff-ng** v1.00 - 11.60: unverified
+- **ps5upload**: v13.0.9 -> v13.0.12 - 11.60: unverified
+
 ## 2026-11-30 04:04 UTC
 - **ps5upload**: v13.0.7 -> v13.0.9 - 11.60: unverified
 
