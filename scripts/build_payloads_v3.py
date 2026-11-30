@@ -22,6 +22,7 @@ TOKEN = os.environ.get("GITHUB_TOKEN")
 # name -> (owner/repo, category, fw_11_60, fw_note)
 REPOS = {
  "etaHEN":                  ("etaHEN/etaHEN", "System & Jailbreak", "likely", "Release page states no range; scene guide: Relapse chain 7.00-13.60 runs etaHEN"),
+ "BrowserPS5":              ("ramalhoboss/BrowserPS5", "Utilities & Tools", "unverified", "INSTALLER (~116 MB): run once, never in autoload. Full WebKit browser (YouTube 4K, WhatsApp/Telegram Web). Needs elfldr + ShadowMountPlus running every time it is opened. Tested 13.60; user reports: works 11.20, fails 12.20"),
  "Elf-Arsenal":             ("git.etawen.dev/soniciso/elf-arsenal", "Utilities & Tools", "likely", "Hosted on git.etawen.dev. All-in-one: web UI on :6969, cheats, saves, FTP, fan control, folder-game mounting; bundles kstuff-lite and ShadowMountPlus (so do not run with TITAN CORE or kstuff-lite). Author tested 4.51 and 12.00; kstuff-lite covers 11.60"),
  "kstuff-ng":               ("EchoStretch/kstuff-ng", "System & Jailbreak", "unverified", "v1.00 Beta: stated 1.00-13.60; new FPKG method is for 12.00-13.60. Not tested on 11.60. Never load together with kstuff-lite or TITAN CORE (which bundles kstuff-lite); try it alone"),
  "kstuff-lite":             ("EchoStretch/kstuff-lite", "System & Jailbreak", "yes", "Stated 3.00-12.70"),
@@ -85,6 +86,7 @@ ASSET_RE = {
  "ps5upload": r"\.elf$",
  "kstuff-ng": r"^kstuff\.elf$",
  "Elf-Arsenal": r"^elf-arsenal.*\.elf$",
+ "BrowserPS5": r"^BrowserPS5\.elf$",
  "padbridge": r"^padbridge(?!-probe).*\.elf$",
  "OmniPad-PS5": r"^OmniPad-PS5.*\.elf$",
  "AnyPad": r"^AnyPad-PS5.*\.elf$",
