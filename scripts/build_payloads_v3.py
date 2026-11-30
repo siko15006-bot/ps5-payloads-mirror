@@ -22,6 +22,7 @@ TOKEN = os.environ.get("GITHUB_TOKEN")
 # name -> (owner/repo, category, fw_11_60, fw_note)
 REPOS = {
  "etaHEN":                  ("etaHEN/etaHEN", "System & Jailbreak", "likely", "Release page states no range; scene guide: Relapse chain 7.00-13.60 runs etaHEN"),
+ "kstuff-ng":               ("EchoStretch/kstuff-ng", "System & Jailbreak", "unverified", "v1.00 Beta: stated 1.00-13.60; new FPKG method is for 12.00-13.60. Not tested on 11.60. Never load together with kstuff-lite or TITAN CORE (which bundles kstuff-lite); try it alone"),
  "kstuff-lite":             ("EchoStretch/kstuff-lite", "System & Jailbreak", "yes", "Stated 3.00-12.70"),
  "elfldr":                  ("ps5-payload-dev/elfldr", "Loaders", "unverified", "No firmware statement"),
  "onionHEN":                ("aydencharles/onionHEN", "System & Jailbreak", "yes", "Stated 4.03-12.70 (do not run with etaHEN/CheatRunner)"),
@@ -81,6 +82,7 @@ ASSET_RE = {
  "WebKit-Autoloader-Installer": r"installer.*\.elf$",
  "etaHEN": r"\.bin$",
  "ps5upload": r"\.elf$",
+ "kstuff-ng": r"^kstuff\.elf$",
  "padbridge": r"^padbridge(?!-probe).*\.elf$",
  "OmniPad-PS5": r"^OmniPad-PS5.*\.elf$",
  "AnyPad": r"^AnyPad-PS5.*\.elf$",
