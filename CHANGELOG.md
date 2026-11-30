@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-11-30 21:59 UTC
+- NEW **BrowserPS5** v1.0.0-rc17 - 11.60: unverified
+
 ## 2026-11-30 21:21 UTC
 - **ps5upload**: v13.0.12 -> v13.0.14 - 11.60: unverified
 

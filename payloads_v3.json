@@ -34,6 +34,21 @@
       "fw_note": "Hosted on git.etawen.dev; kept as-is"
     },
     {
+      "name": "BrowserPS5",
+      "filename": "BrowserPS5_v1.0.0-rc17.elf",
+      "url": "https://github.com/siko15006-bot/ps5-payloads-mirror/releases/download/payloads-mirror/BrowserPS5_v1.0.0-rc17.elf",
+      "source": "https://github.com/ramalhoboss/BrowserPS5/releases",
+      "source_direct": "https://github.com/ramalhoboss/BrowserPS5/releases/download/v1.0.0-rc17/BrowserPS5.elf",
+      "version": "v1.0.0-rc17",
+      "last_update": "2026-11-18",
+      "category": "Utilities & Tools",
+      "checksum": "61a5cb6848dcb3c145c22e24a1433b66801d7770b8331f00b25a2fea3f80a575",
+      "prerelease": false,
+      "description": "**A USB keyboard now types with the layout of the UK, France (AZERTY), Germany (QWERTZ), Spain or Italy.** With rc14, rc",
+      "fw_11_60": "unverified",
+      "fw_note": "INSTALLER (~116 MB): run once, never in autoload. Full WebKit browser (YouTube 4K, WhatsApp/Telegram Web). Needs elfldr + ShadowMountPlus running every time it is opened. Tested 13.60; user reports: works 11.20, fails 12.20"
+    },
+    {
       "name": "kstuff-ng",
       "filename": "kstuff-ng_v1.00.elf",
       "url": "https://github.com/siko15006-bot/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng_v1.00.elf",
