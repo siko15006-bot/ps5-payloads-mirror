@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-11-30 15:12 UTC
+- **pldmgr**: v0.6.4 -> v0.6.5 - 11.60: likely
+
 ## 2026-11-30 14:18 UTC
 - NEW **kstuff-ng** v1.00 - 11.60: unverified
 - **ps5upload**: v13.0.9 -> v13.0.12 - 11.60: unverified
