@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-02 04:14 UTC
+- **kstuff-ng**: v1.01 -> v1.02 - 11.60: unverified
+- **ps5upload**: v13.0.16 -> v13.0.17 - 11.60: unverified
+
 ## 2026-12-01 21:34 UTC
 - NEW **HyperHEN** HYPERHEN_V0_9_5 - 11.60: unverified
 - **kstuff-ng**: v1.00 -> v1.01 - 11.60: unverified
