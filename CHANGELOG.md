@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-03 04:47 UTC
+- **onionHEN**: nightly -> nightly-2026-12-02 (pre-release) - 11.60: yes
+- **ps5upload**: v13.0.17 -> v13.0.21 - 11.60: unverified
+- **Kraken-Mount**: v0.4.3 -> v0.4.4 - 11.60: unverified
+- **PS5-KBM-Bridge**: v0.15.1 -> v0.19 - 11.60: yes
+
 ## 2026-12-02 04:14 UTC
 - **kstuff-ng**: v1.01 -> v1.02 - 11.60: unverified
 - **ps5upload**: v13.0.16 -> v13.0.17 - 11.60: unverified
