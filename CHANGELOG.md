@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-04 14:37 UTC
+- **ps5upload**: v13.1.0 -> v13.1.2 - 11.60: unverified
+
 ## 2026-12-04 05:50 UTC
 - **kstuff-ng**: v1.02 -> v1.03 - 11.60: unverified
 - **onionHEN**: nightly-2026-12-02 -> v1.0.0-beta2 - 11.60: yes
