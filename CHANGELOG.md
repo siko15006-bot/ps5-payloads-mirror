@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-05 04:11 UTC
+- **kstuff-ng**: v1.03 -> v1.04 - 11.60: unverified
+- **onionHEN**: v1.0.0-beta2 -> nightly-2026-12-05 (pre-release) - 11.60: yes
+- **pldmgr**: v0.6.5 -> v0.6.6 - 11.60: likely
+- **ps5upload**: v13.1.2 -> v13.1.4 - 11.60: unverified
+
 ## 2026-12-04 14:37 UTC
 - **ps5upload**: v13.1.0 -> v13.1.2 - 11.60: unverified
 
