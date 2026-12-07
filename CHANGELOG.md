@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-07 14:58 UTC
+- **onionHEN**: nightly-2026-12-07 -> v1.0.0-beta3 - 11.60: yes
+- **ps5-web-file-manager**: v1.15 -> v1.15b - 11.60: yes
+- **ps5upload**: v13.1.11 -> v13.1.13 - 11.60: unverified
+
 ## 2026-12-07 03:13 UTC
 - **onionHEN**: nightly-2026-12-05 -> nightly-2026-12-07 (pre-release) - 11.60: yes
 - **ps5upload**: v13.1.10 -> v13.1.11 - 11.60: unverified
