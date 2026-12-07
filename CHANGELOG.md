@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-07 03:13 UTC
+- **onionHEN**: nightly-2026-12-05 -> nightly-2026-12-07 (pre-release) - 11.60: yes
+- **ps5upload**: v13.1.10 -> v13.1.11 - 11.60: unverified
+
 ## 2026-12-06 21:43 UTC
 - **ps5upload**: v13.1.9 -> v13.1.10 - 11.60: unverified
 
