@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-08 16:28 UTC
+- **NeoEnabler**: v0.7.1-experimental -> v0.8.0 - 11.60: yes
+- **ps5upload**: v13.1.16 -> v13.1.18 - 11.60: unverified
+- **ps-patch-system**: 38108724867 -> 48007192576 - 11.60: unverified
+
 ## 2026-12-08 04:10 UTC
 - **ps5upload**: v13.1.13 -> v13.1.16 - 11.60: unverified
 - **WebKit-Autoloader-Installer**: v0.8.4 -> v0.9.0 - 11.60: yes
