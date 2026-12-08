@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-08 04:10 UTC
+- **ps5upload**: v13.1.13 -> v13.1.16 - 11.60: unverified
+- **WebKit-Autoloader-Installer**: v0.8.4 -> v0.9.0 - 11.60: yes
+
 ## 2026-12-07 14:58 UTC
 - **onionHEN**: nightly-2026-12-07 -> v1.0.0-beta3 - 11.60: yes
 - **ps5-web-file-manager**: v1.15 -> v1.15b - 11.60: yes
