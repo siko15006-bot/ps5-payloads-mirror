@@ -413,8 +413,8 @@
       "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1",
       "prerelease": false,
-      "fw_11_60": "unverified",
-      "fw_note": "No firmware statement"
+      "fw_11_60": "likely",
+      "fw_note": "Memory debugger for PC cheat/trainer tools (wire-compatible with ctn ps5debug 1.0b5). Author states firmware support through 13.60 since v1.3.2; 11.60 not separately confirmed"
     },
     {
       "name": "ftpsrv-drakmor",
