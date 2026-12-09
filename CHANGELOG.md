@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-09 16:17 UTC
+- **onionHEN**: v1.0.0-beta3 -> v1.0.0-beta4 - 11.60: yes
+- **ps5-exporter**: v0.3.1 -> v0.3.2 - 11.60: unverified
+- **ps5-dump-forge**: v0.6.2 -> v0.6.3 - 11.60: unverified
+- **ps5-patchdl**: v0.3.13 -> v0.3.14 - 11.60: yes
+
 ## 2026-12-09 02:25 UTC
 - **ps5upload**: v13.1.18 -> v13.1.20 - 11.60: unverified
 
