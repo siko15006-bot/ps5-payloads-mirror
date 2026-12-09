@@ -34,6 +34,21 @@
       "fw_note": "Hosted on git.etawen.dev; kept as-is"
     },
     {
+      "name": "nexHEN",
+      "filename": "nexHEN_v1.00.elf",
+      "url": "https://github.com/siko15006-bot/ps5-payloads-mirror/releases/download/payloads-mirror/nexHEN_v1.00.elf",
+      "source": "https://github.com/ItsJokerZz/nexHEN/releases",
+      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.00/nexHEN-PS5.elf",
+      "version": "v1.00",
+      "last_update": "2026-12-08",
+      "category": "System & Jailbreak",
+      "checksum": "197bf3959d973f1b159c1b3acb9f00dd98e0657864d4c19a592304fd994077b0",
+      "prerelease": false,
+      "description": "nexHEN",
+      "fw_11_60": "unverified",
+      "fw_note": "HEN + Toolbox (Settings > nexHEN Toolbox): plugins, cheats, home-screen folders, etaHEN-compatible ports (9028/9090). Needs kstuff loaded first for fake PKGs. Replaces etaHEN/onionHEN; do not combine with HyperHEN or Elf Arsenal. Stated for any PS5 firmware with a kernel exploit"
+    },
+    {
       "name": "HyperHEN",
       "filename": "HyperHEN_HYPERHEN_V0_9_5.elf",
       "url": "https://github.com/siko15006-bot/ps5-payloads-mirror/releases/download/payloads-mirror/HyperHEN_HYPERHEN_V0_9_5.elf",

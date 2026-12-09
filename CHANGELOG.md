@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-09 16:24 UTC
+- NEW **nexHEN** v1.00 - 11.60: unverified
+
 ## 2026-12-09 16:17 UTC
 - **onionHEN**: v1.0.0-beta3 -> v1.0.0-beta4 - 11.60: yes
 - **ps5-exporter**: v0.3.1 -> v0.3.2 - 11.60: unverified
