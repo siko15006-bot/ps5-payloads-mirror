@@ -22,6 +22,7 @@ TOKEN = os.environ.get("GITHUB_TOKEN")
 # name -> (owner/repo, category, fw_11_60, fw_note)
 REPOS = {
  "etaHEN":                  ("etaHEN/etaHEN", "System & Jailbreak", "likely", "Release page states no range; scene guide: Relapse chain 7.00-13.60 runs etaHEN"),
+ "nexHEN":                  ("ItsJokerZz/nexHEN", "System & Jailbreak", "unverified", "HEN + Toolbox (Settings > nexHEN Toolbox): plugins, cheats, home-screen folders, etaHEN-compatible ports (9028/9090). Needs kstuff loaded first for fake PKGs. Replaces etaHEN/onionHEN; do not combine with HyperHEN or Elf Arsenal. Stated for any PS5 firmware with a kernel exploit"),
  "HyperHEN":                ("Michele-M-Media/HYPERHEN", "System & Jailbreak", "unverified", "All-in-one HEN stack (bundles kstuff, ShadowMountPlus, Toolbox injected into ShellUI). 11.60 uses a reduced compatibility route; only 5.00 is runtime-validated by the author. Do not run with TITAN CORE, Elf Arsenal or any kstuff. Full reboot before first run; close the browser when prompted"),
  "BrowserPS5":              ("ramalhoboss/BrowserPS5", "Utilities & Tools", "unverified", "INSTALLER (~116 MB): run once, never in autoload. Full WebKit browser (YouTube 4K, WhatsApp/Telegram Web). Needs elfldr + ShadowMountPlus running every time it is opened. Tested 13.60; user reports: works 11.20, fails 12.20"),
  "Elf-Arsenal":             ("git.etawen.dev/soniciso/elf-arsenal", "Utilities & Tools", "likely", "Hosted on git.etawen.dev. All-in-one: web UI on :6969, cheats, saves, FTP, fan control, folder-game mounting; bundles kstuff-lite and ShadowMountPlus (so do not run with TITAN CORE or kstuff-lite). Author tested 4.51 and 12.00; kstuff-lite covers 11.60"),
@@ -89,6 +90,7 @@ ASSET_RE = {
  "Elf-Arsenal": r"^elf-arsenal.*\.elf$",
  "BrowserPS5": r"^BrowserPS5\.elf$",
  "HyperHEN": r"^HyperHEN-v.*\.elf$",
+ "nexHEN": r"^nexHEN-PS5\.elf$",
  "padbridge": r"^padbridge(?!-probe).*\.elf$",
  "OmniPad-PS5": r"^OmniPad-PS5.*\.elf$",
  "AnyPad": r"^AnyPad-PS5.*\.elf$",
