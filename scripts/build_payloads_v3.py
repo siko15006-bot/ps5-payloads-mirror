@@ -46,7 +46,7 @@ REPOS = {
  "ps-patch-system":         ("illusionyy/ps-patch-system", "Utilities & Tools", "unverified", "Only mentions 7.XX patterns"),
  "PKG-Manager":             ("itsPLK/ps5-pkg-manager", "Utilities & Tools", "unverified", "No firmware statement"),
  "ps5-app-dumper":          ("EchoStretch/ps5-app-dumper", "Utilities & Tools", "unverified", "No firmware statement"),
- "ps5debug-NG":             ("Pharaoh2k/ps5debug-NG", "System & Jailbreak", "unverified", "No firmware statement"),
+ "ps5debug-NG":             ("Pharaoh2k/ps5debug-NG", "System & Jailbreak", "likely", "Memory debugger for PC cheat/trainer tools (wire-compatible with ctn ps5debug 1.0b5). Author states firmware support through 13.60 since v1.3.2; 11.60 not separately confirmed"),
  "ftpsrv-drakmor":          ("drakmor/ftpsrv", "Networking & Servers", "unverified", "No firmware statement"),
  "ps5-linux-loader":        ("ps5-linux/ps5-linux-loader", "Loaders", "unverified", "No firmware statement"),
  "ps5-date-time-sync":      ("kerrdec97/ps5-date-time-sync", "Utilities & Tools", "unverified", "No firmware statement"),
