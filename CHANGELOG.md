@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-10 23:55 UTC
+- **onionHEN**: v1.0.0-beta4 -> v1.0.0-beta5 - 11.60: yes
+- **ps5upload**: v13.1.23 -> v13.1.26 - 11.60: unverified
+- **WebKit-Autoloader-Installer**: v0.9.0 -> v0.9.1-pre-8736bec (pre-release) - 11.60: yes
+- **Kraken-Mount**: v0.4.4 -> v0.4.5 - 11.60: unverified
+- **ps5-patchdl**: v0.3.14 -> v0.3.15 - 11.60: yes
+
 ## 2026-12-10 06:42 UTC
 - **nexHEN**: v1.00 -> v1.05 - 11.60: unverified
 - **ps5-web-file-manager**: v1.15b -> v1.16 - 11.60: yes
