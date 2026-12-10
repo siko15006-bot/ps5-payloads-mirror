@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-10 06:42 UTC
+- **nexHEN**: v1.00 -> v1.05 - 11.60: unverified
+- **ps5-web-file-manager**: v1.15b -> v1.16 - 11.60: yes
+- **ps5upload**: v13.1.20 -> v13.1.23 - 11.60: unverified
+
 ## 2026-12-09 16:24 UTC
 - NEW **nexHEN** v1.00 - 11.60: unverified
 
