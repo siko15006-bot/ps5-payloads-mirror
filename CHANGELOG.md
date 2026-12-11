@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-11 14:38 UTC
+- **onionHEN**: v1.0.0-beta5 -> v1.0.0-beta6 - 11.60: yes
+- **ps5upload**: v13.1.26 -> v13.1.28 - 11.60: unverified
+
 ## 2026-12-10 23:55 UTC
 - **onionHEN**: v1.0.0-beta4 -> v1.0.0-beta5 - 11.60: yes
 - **ps5upload**: v13.1.23 -> v13.1.26 - 11.60: unverified
