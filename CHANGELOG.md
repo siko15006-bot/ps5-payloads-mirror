@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-13 12:55 UTC
+- **nexHEN**: v1.05 -> v1.10 - 11.60: unverified
+- **onionHEN**: v1.0.0-beta6 -> v1.0.0-beta7 - 11.60: yes
+- **ps5upload**: v13.1.33 -> v13.1.35 - 11.60: unverified
+- **Kraken-Mount**: v0.4.5 -> v0.5.0 - 11.60: unverified
+
 ## 2026-12-12 23:55 UTC
 - **ps5upload**: v13.1.30 -> v13.1.33 - 11.60: unverified
 - **ps5-dump-forge**: v0.6.3 -> v0.6.4 - 11.60: unverified
