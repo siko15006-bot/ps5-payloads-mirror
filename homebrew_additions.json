@@ -46,6 +46,36 @@
       "description": "Keyboard, mouse and wheel input bridge; update improves switching back to a wheel.",
       "fw_11_60": "yes",
       "fw_note": "Project reports development on 11.60; this build was not independently tested."
+    },
+    {
+      "name": "tom-ps5-usbnet",
+      "filename": "tom-ps5-usbnet.elf",
+      "url": "https://github.com/wujiezero/tom-ps5-usbnet/releases/download/v0.5.1/tom-ps5-usbnet.elf",
+      "source": "https://github.com/wujiezero/tom-ps5-usbnet/releases/tag/v0.5.1",
+      "source_direct": "https://github.com/wujiezero/tom-ps5-usbnet/releases/download/v0.5.1/tom-ps5-usbnet.elf",
+      "version": "v0.5.1",
+      "last_update": "2026-12-14",
+      "category": "Networking & Servers",
+      "checksum": "6fbd89f7fc693efe0c7a1d05b1bcfc7b74d3ecac0353feaf7be4a13b894d050f",
+      "prerelease": false,
+      "description": "Driver for supported USB Ethernet adapters; updated connection handling and logs.",
+      "fw_11_60": "unverified",
+      "fw_note": "No confirmed test of this release on firmware 11.60."
+    },
+    {
+      "name": "ytps5",
+      "filename": "ytps5.elf",
+      "url": "https://github.com/MasterShivnath007/ytps5-sponsorblock/releases/download/v1.4.0/ytps5.elf",
+      "source": "https://github.com/MasterShivnath007/ytps5-sponsorblock/releases/tag/v1.4.0",
+      "source_direct": "https://github.com/MasterShivnath007/ytps5-sponsorblock/releases/download/v1.4.0/ytps5.elf",
+      "version": "v1.4.0",
+      "last_update": "2026-12-14",
+      "category": "Utilities & Tools",
+      "checksum": "b8b663587daa186e5978f724abe1f8bb3120bcedfd76b61c417c1fd59dbf990e",
+      "prerelease": false,
+      "description": "YouTube playback-speed controls. Removed startup update check.",
+      "fw_11_60": "unverified",
+      "fw_note": "No confirmed test of this release on firmware 11.60."
     }
   ]
 }
