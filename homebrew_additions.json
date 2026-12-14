@@ -1,0 +1,51 @@
+{
+  "name": "PS5 Homebrew Additions",
+  "icons_url": "icons.json",
+  "payloads": [
+    {
+      "name": "PS5 Home Screen Manager",
+      "filename": "HomeScreenManager.elf",
+      "url": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.4/HomeScreenManager.elf",
+      "source": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/tag/v2.4",
+      "source_direct": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.4/HomeScreenManager.elf",
+      "version": "v2.4",
+      "last_update": "2026-12-14",
+      "category": "Utilities & Tools",
+      "checksum": "a0b08e71d3cd019303319a06fb335126ab0968179edf47e80fc75c5051527e76",
+      "prerelease": false,
+      "description": "Customize PS5 home screen folders, tiles, wallpapers and music.",
+      "fw_11_60": "unverified",
+      "fw_note": "Release notes do not confirm testing on firmware 11.60."
+    },
+    {
+      "name": "Launcher5",
+      "filename": "launcher5.elf",
+      "url": "https://github.com/cedsaill3/Launcher5/releases/download/v2.5.21/launcher5.elf",
+      "source": "https://github.com/cedsaill3/Launcher5/releases/tag/v2.5.21",
+      "source_direct": "https://github.com/cedsaill3/Launcher5/releases/download/v2.5.21/launcher5.elf",
+      "version": "v2.5.21",
+      "last_update": "2026-12-14",
+      "category": "Utilities & Tools",
+      "checksum": "a96f365ce9c89fb4c8f1d67c5ebec5e44796498f8c9c818915bc44c07d199abd",
+      "prerelease": false,
+      "description": "Controller-friendly game library and launcher with cover flow and themes.",
+      "fw_11_60": "unverified",
+      "fw_note": "Release notes do not confirm testing on firmware 11.60."
+    },
+    {
+      "name": "PS5 Control Hub",
+      "filename": "ps5-control-hub-v026.elf",
+      "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.26/ps5-control-hub-v026.elf",
+      "source": "https://github.com/coru182/PS5-Control-Hub/releases/tag/v0.26",
+      "source_direct": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.26/ps5-control-hub-v026.elf",
+      "version": "v0.26",
+      "last_update": "2026-12-13",
+      "category": "Utilities & Tools",
+      "checksum": "71020a48f5b58fd8d718db49d17549ac036fcf8f66a92107c8d61f3f521307a1",
+      "prerelease": false,
+      "description": "Keyboard, mouse and wheel input bridge; update improves switching back to a wheel.",
+      "fw_11_60": "yes",
+      "fw_note": "Project reports development on 11.60; this build was not independently tested."
+    }
+  ]
+}
