@@ -1,0 +1,21 @@
+{
+  "name": "PS5 Performance - PrefBar",
+  "icons_url": "icons.json",
+  "payloads": [
+    {
+      "name": "PrefBar",
+      "filename": "Prefbar_V0.4.0.elf",
+      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.0/Prefbar_V0.4.0.elf",
+      "source": "https://github.com/X1NONs/PrefBar/releases/tag/v0.4.0",
+      "source_direct": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.0/Prefbar_V0.4.0.elf",
+      "version": "v0.4.0",
+      "last_update": "2026-12-16",
+      "category": "Utilities & Tools",
+      "checksum": "908113b94f2411b258e691b66094ab8e5678021f998f459a5f24498285a4efd4",
+      "prerelease": false,
+      "description": "In-game FPS, frame times, RAM/VRAM and temperature overlay. Does not boost FPS.",
+      "fw_11_60": "likely",
+      "fw_note": "Upstream lists 11.xx as supported. This exact device has not been tested. Web Control Center has no authentication."
+    }
+  ]
+}
