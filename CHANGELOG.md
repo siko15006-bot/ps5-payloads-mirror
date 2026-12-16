@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-16 07:56 UTC
+- **kstuff-ng**: v1.04 -> v1.05 - 11.60: yes
+- **ps5-patchdl**: v0.3.16 -> v0.3.17 - 11.60: yes
+
 ## 2026-12-14 22:13 UTC
 - **onionHEN**: v1.0.0-beta7 -> v1.0.0-beta8 - 11.60: yes
 - **ps5upload**: v13.1.37 -> v13.1.38 - 11.60: unverified
