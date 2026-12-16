@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-16 18:47 UTC
+- **ps5-web-file-manager**: v1.16 -> v1.17 - 11.60: yes
+
 ## 2026-12-16 07:56 UTC
 - **kstuff-ng**: v1.04 -> v1.05 - 11.60: yes
 - **ps5-patchdl**: v0.3.16 -> v0.3.17 - 11.60: yes
