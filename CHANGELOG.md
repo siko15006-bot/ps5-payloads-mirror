@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-17 07:00 UTC
+- **onionHEN**: v1.0.0-beta8 -> v1.0.0-beta9 - 11.60: yes
+- **ps5upload**: v13.1.38 -> v13.1.39 - 11.60: unverified
+
 ## 2026-12-17 00:50 UTC
 - **ftpsrv**: v0.22 -> v0.23 - 11.60: unverified
 - **BFpilot**: v0.4.9 -> v0.5.0-beta.1 (pre-release) - 11.60: unverified
