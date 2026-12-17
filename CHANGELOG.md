@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-17 00:50 UTC
+- **ftpsrv**: v0.22 -> v0.23 - 11.60: unverified
+- **BFpilot**: v0.4.9 -> v0.5.0-beta.1 (pre-release) - 11.60: unverified
+
 ## 2026-12-16 18:47 UTC
 - **ps5-web-file-manager**: v1.16 -> v1.17 - 11.60: yes
 
