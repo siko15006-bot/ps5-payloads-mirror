@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-17 22:43 UTC
+- **ps5upload**: v13.1.39 -> v13.1.40 - 11.60: unverified
+
 ## 2026-12-17 07:00 UTC
 - **onionHEN**: v1.0.0-beta8 -> v1.0.0-beta9 - 11.60: yes
 - **ps5upload**: v13.1.38 -> v13.1.39 - 11.60: unverified
