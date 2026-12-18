@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-18 19:37 UTC
+- **BFpilot**: v0.5.0-beta.1 -> v0.5.0-beta.2 (pre-release) - 11.60: unverified
+
 ## 2026-12-18 14:51 UTC
 - **ps5upload**: v13.1.40 -> v13.1.42 - 11.60: unverified
 
