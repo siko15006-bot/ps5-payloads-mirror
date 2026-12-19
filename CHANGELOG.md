@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-19 04:45 UTC
+- **ps5upload**: v13.1.43 -> v13.1.44 - 11.60: unverified
+
 ## 2026-12-18 23:29 UTC
 - **ps5upload**: v13.1.42 -> v13.1.43 - 11.60: unverified
 
