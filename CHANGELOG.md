@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-19 22:54 UTC
+- **ps5upload**: v13.1.45 -> v13.1.46 - 11.60: unverified
+- **BFpilot**: v0.5.0-beta.2 -> v0.5.0 - 11.60: unverified
+
 ## 2026-12-19 15:45 UTC
 - **Kraken-Mount**: v0.5.1 -> v0.6.0 - 11.60: unverified
 
