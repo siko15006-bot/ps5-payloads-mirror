@@ -76,6 +76,36 @@
       "description": "YouTube playback-speed controls. Removed startup update check.",
       "fw_11_60": "unverified",
       "fw_note": "No confirmed test of this release on firmware 11.60."
+    },
+    {
+      "name": "Haul",
+      "filename": "haul.elf",
+      "url": "https://github.com/Dang3rZone/Haul/releases/download/v2.2.0/haul.elf",
+      "source": "https://github.com/Dang3rZone/Haul/releases/tag/v2.2.0",
+      "source_direct": "https://github.com/Dang3rZone/Haul/releases/download/v2.2.0/haul.elf",
+      "version": "v2.2.0",
+      "last_update": "2026-12-18",
+      "category": "Utilities & Tools",
+      "checksum": "aa837ed8d858195e9b332586112d519e167bea6f9d93d467ab6f9e96556dfe09",
+      "prerelease": false,
+      "description": "Storage and file management; review before any deletion or installation. Local network service; no confirmed firmware 11.60 compatibility.",
+      "fw_11_60": "unverified",
+      "fw_note": "Publisher reports original PS5 testing on 13.00. This release has not been independently tested on 11.60."
+    },
+    {
+      "name": "OneShot Save Transfer",
+      "filename": "PPSA38500_to_PPSA01547_OneShot_v3.elf",
+      "url": "https://github.com/re4re43/OneShot/releases/download/1/PPSA38500_to_PPSA01547_OneShot_v3.elf",
+      "source": "https://github.com/re4re43/OneShot/releases/tag/1",
+      "source_direct": "https://github.com/re4re43/OneShot/releases/download/1/PPSA38500_to_PPSA01547_OneShot_v3.elf",
+      "version": "v3",
+      "last_update": "2026-12-19",
+      "category": "Utilities & Tools",
+      "checksum": "8a7ded13b6a4dbfc6e6a46587f06e9ec6cab1d4477e97c431cb2a20b03fdee01",
+      "prerelease": false,
+      "description": "Experimental save transfer for specific title IDs PPSA38500 and PPSA01547. Preserve original saves; test release.",
+      "fw_11_60": "unverified",
+      "fw_note": "Upstream release is marked test in notes; firmware 11.60 is not confirmed. Direct publisher link only, no redistributed binary."
     }
   ]
 }
