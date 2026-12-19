@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-19 10:34 UTC
+- **ps5upload**: v13.1.44 -> v13.1.45 - 11.60: unverified
+- **ps5-dump-forge**: v0.6.4 -> v0.7.0 - 11.60: unverified
+
 ## 2026-12-19 04:45 UTC
 - **ps5upload**: v13.1.43 -> v13.1.44 - 11.60: unverified
 
