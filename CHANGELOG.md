@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-20 15:40 UTC
+- NEW **PS5-HomeScreenManager** v2.4 - 11.60: unverified
+- NEW **Launcher5** v2.5.25 - 11.60: unverified
+- NEW **PS5-Control-Hub** v0.26 - 11.60: likely
+- NEW **tom-ps5-usbnet** v0.5.1 - 11.60: unverified
+- NEW **ytps5** v1.4.0 - 11.60: unverified
+- NEW **Haul** v2.3.0 - 11.60: unverified
+
 ## 2026-12-20 14:15 UTC
 - **ps5upload**: v13.1.48 -> v13.1.49 - 11.60: unverified
 
