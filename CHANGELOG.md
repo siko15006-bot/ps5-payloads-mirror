@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-20 01:45 UTC
+- **PoorDS4**: v0.2.0 -> v0.3.0 - 11.60: yes
+
 ## 2026-12-19 22:54 UTC
 - **ps5upload**: v13.1.45 -> v13.1.46 - 11.60: unverified
 - **BFpilot**: v0.5.0-beta.2 -> v0.5.0 - 11.60: unverified
