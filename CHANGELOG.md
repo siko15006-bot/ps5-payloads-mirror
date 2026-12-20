@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-20 07:50 UTC
+- **ps5upload**: v13.1.46 -> v13.1.48 - 11.60: unverified
+
 ## 2026-12-20 01:45 UTC
 - **PoorDS4**: v0.2.0 -> v0.3.0 - 11.60: yes
 
