@@ -769,7 +769,7 @@
       "prerelease": false,
       "description": "# Kraken Mount v0.0.1-beta\r",
       "fw_11_60": "unverified",
-      "fw_note": "Runs PS5/PS4 games from external drives (debug FPKG, .ffpfsc, .exfat, folders). Still pre-1.0; no firmware statement or rest-mode handling found. Do not load together with TITAN CORE or ShadowMountPlus"
+      "fw_note": "Runs PS5/PS4 games from external drives (debug FPKG, .ffpfsc, .exfat, folders). Still pre-1.0; no firmware statement or rest-mode handling found."
     },
     {
       "name": "PS5-Suite",
