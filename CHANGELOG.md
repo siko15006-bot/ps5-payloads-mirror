@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-21 04:59 UTC
+- **ps5upload**: v13.1.49 -> v13.1.51 - 11.60: unverified
+
 ## 2026-12-20 15:40 UTC
 - NEW **PS5-HomeScreenManager** v2.4 - 11.60: unverified
 - NEW **Launcher5** v2.5.25 - 11.60: unverified
