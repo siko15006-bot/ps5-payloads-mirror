@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-22 03:12 UTC
+- **ps5upload**: v13.1.52 -> v13.1.53 - 11.60: unverified
+
 ## 2026-12-21 21:36 UTC
 - **BFpilot**: v0.5.0 -> v0.5.1 - 11.60: unverified
 - **PS5-Suite**: v8.1.1 -> v8.2.0 - 11.60: unverified
