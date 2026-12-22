@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-22 19:02 UTC
+- **Haul**: v2.4.0 -> v2.4.2 - 11.60: unverified
+- **NeoEnabler**: v0.8.0 -> v0.9.0-experimental (pre-release) - 11.60: yes
+- **ps5-web-file-manager**: v1.17 -> v1.18 - 11.60: yes
+- **ps5upload**: v13.1.53 -> v13.1.55 - 11.60: unverified
+- **ps5-dump-forge**: v0.7.0 -> v0.7.1 - 11.60: unverified
+- **ShadowMountPlus**: 1.7beta12 -> 1.7beta13 (pre-release) - 11.60: unverified
+- **ftpsrv-drakmor**: 1.16-ng-stable -> 1.16.1-ng (pre-release) - 11.60: unverified
+- **Kraken-Mount**: v0.6.0 -> v0.6.1 - 11.60: unverified
+
 ## 2026-12-22 11:16 UTC
 - **Haul**: v2.3.0 -> v2.4.0 - 11.60: unverified
 - NEW **Elf-Arsenal** v1.6.23 - 11.60: likely
