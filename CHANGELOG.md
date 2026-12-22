@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-22 11:16 UTC
+- **Haul**: v2.3.0 -> v2.4.0 - 11.60: unverified
+- NEW **Elf-Arsenal** v1.6.23 - 11.60: likely
+
 ## 2026-12-22 03:12 UTC
 - **ps5upload**: v13.1.52 -> v13.1.53 - 11.60: unverified
 
