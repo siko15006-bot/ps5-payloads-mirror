@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-23 13:29 UTC
+- **ps5-dump-forge**: v0.7.1 -> v0.7.2 - 11.60: unverified
+- **WelcomeHubActivator**: v1.2.0 -> v1.3.0 - 11.60: yes
+- **Kraken-Mount**: v0.6.1 -> v0.6.2 - 11.60: unverified
+
 ## 2026-12-23 05:39 UTC
 - **ps5upload**: v13.1.55 -> v13.1.56 - 11.60: unverified
 
