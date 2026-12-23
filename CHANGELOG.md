@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-23 19:52 UTC
+- **ps5upload**: v13.1.56 -> v13.1.57 - 11.60: unverified
+- **ShadowMountPlus**: 1.7beta13 -> 1.17beta13b - 11.60: unverified
+
 ## 2026-12-23 13:29 UTC
 - **ps5-dump-forge**: v0.7.1 -> v0.7.2 - 11.60: unverified
 - **WelcomeHubActivator**: v1.2.0 -> v1.3.0 - 11.60: yes
