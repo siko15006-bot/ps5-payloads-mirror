@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-24 05:55 UTC
+- **ps5upload**: v13.1.57 -> v14.0.0 (pre-release) - 11.60: unverified
+
 ## 2026-12-23 19:52 UTC
 - **ps5upload**: v13.1.56 -> v13.1.57 - 11.60: unverified
 - **ShadowMountPlus**: 1.7beta13 -> 1.17beta13b - 11.60: unverified
