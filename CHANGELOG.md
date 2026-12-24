@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-24 19:53 UTC
+- **ps5upload**: v14.0.1 -> v14.0.2 - 11.60: unverified
+- **ftpsrv-drakmor**: 1.16.1-ng -> 1.16.2-ng (pre-release) - 11.60: unverified
+- **nanoDNS**: 0.4 -> 0.4a - 11.60: unverified
+
 ## 2026-12-24 13:37 UTC
 - **PS5-HomeScreenManager**: v2.4 -> v2.5 - 11.60: unverified
 - **ps5upload**: v14.0.0 -> v14.0.1 - 11.60: unverified
