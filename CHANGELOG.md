@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-25 00:00 UTC
+- **zftpd**: v1.7.1 -> 1.7.2 - 11.60: unverified
+
 ## 2026-12-24 19:53 UTC
 - **ps5upload**: v14.0.1 -> v14.0.2 - 11.60: unverified
 - **ftpsrv-drakmor**: 1.16.1-ng -> 1.16.2-ng (pre-release) - 11.60: unverified
