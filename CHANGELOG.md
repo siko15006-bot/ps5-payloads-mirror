@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-25 13:28 UTC
+- **ps5upload**: v14.0.2 -> v14.0.3 - 11.60: unverified
+- **Kraken-Mount**: v0.6.2 -> v0.6.3 - 11.60: unverified
+
 ## 2026-12-25 05:31 UTC
 - **nexHEN**: v1.10 -> v1.50 - 11.60: unverified
 
