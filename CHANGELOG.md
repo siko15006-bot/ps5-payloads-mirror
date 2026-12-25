@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-25 23:49 UTC
+- **ps5upload**: v14.0.4 -> v14.0.5 - 11.60: unverified
+- **zftpd**: 1.7.2 -> v1.7.3 - 11.60: unverified
+
 ## 2026-12-25 19:41 UTC
 - **ps5upload**: v14.0.3 -> v14.0.4 - 11.60: unverified
 - **ps5debug-NG**: 1.3.3 -> 1.3.4 - 11.60: likely
