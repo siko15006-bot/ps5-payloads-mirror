@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-25 05:31 UTC
+- **nexHEN**: v1.10 -> v1.50 - 11.60: unverified
+
 ## 2026-12-25 00:00 UTC
 - **zftpd**: v1.7.1 -> 1.7.2 - 11.60: unverified
 
