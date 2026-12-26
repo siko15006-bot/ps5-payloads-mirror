@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-26 21:37 UTC
+- **Haul**: v2.4.2 -> v2.4.3 - 11.60: unverified
+- **PS5-Suite**: v8.2.0 -> v8.2.2 - 11.60: unverified
+- **PoorDS4**: v0.3.1-beta.4 -> v0.3.1-beta.6 (pre-release) - 11.60: yes
+
 ## 2026-12-26 17:58 UTC
 - **ps5upload**: v14.0.8 -> v14.0.10 - 11.60: unverified
 - **BFpilot**: v0.5.1 -> v0.5.2 - 11.60: unverified
