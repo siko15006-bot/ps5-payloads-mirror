@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-26 12:46 UTC
+- **ps5upload**: v14.0.6 -> v14.0.8 - 11.60: unverified
+- **zftpd**: v1.8.0 -> v1.9.0-beta (pre-release) - 11.60: unverified
+- **WelcomeHubActivator**: v1.3.0 -> v1.4.0 - 11.60: yes
+- **ps5-patchdl**: v0.3.18 -> v0.3.19 - 11.60: yes
+
 ## 2026-12-26 05:28 UTC
 - **ps5upload**: v14.0.5 -> v14.0.6 - 11.60: unverified
 - **zftpd**: v1.7.3 -> v1.8.0 - 11.60: unverified
