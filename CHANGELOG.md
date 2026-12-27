@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-27 15:59 UTC
+- **ps5upload**: v14.0.10 -> v14.0.11 - 11.60: unverified
+- **ps5-dump-forge**: v0.7.2 -> v0.7.3 - 11.60: unverified
+- **zftpd**: v1.9.0-beta.2 -> v1.9.0-beta.3 (pre-release) - 11.60: unverified
+- **Kraken-Mount**: v0.6.3 -> v0.6.4 - 11.60: unverified
+
 ## 2026-12-27 08:33 UTC
 - **CheatRunner**: v0.18.1 -> v0.18.2 - 11.60: unverified
 - **ProsperoMgr**: v1.2.1 -> v1.2.2 - 11.60: unverified
