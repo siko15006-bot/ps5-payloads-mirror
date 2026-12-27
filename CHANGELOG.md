@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-27 08:33 UTC
+- **CheatRunner**: v0.18.1 -> v0.18.2 - 11.60: unverified
+- **ProsperoMgr**: v1.2.1 -> v1.2.2 - 11.60: unverified
+
 ## 2026-12-27 01:19 UTC
 - **kstuff-ng**: v1.05 -> v1.06 - 11.60: yes
 - **zftpd**: v1.9.0-beta -> v1.9.0-beta.2 (pre-release) - 11.60: unverified
