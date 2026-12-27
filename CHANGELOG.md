@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-27 01:19 UTC
+- **kstuff-ng**: v1.05 -> v1.06 - 11.60: yes
+- **zftpd**: v1.9.0-beta -> v1.9.0-beta.2 (pre-release) - 11.60: unverified
+
 ## 2026-12-26 21:37 UTC
 - **Haul**: v2.4.2 -> v2.4.3 - 11.60: unverified
 - **PS5-Suite**: v8.2.0 -> v8.2.2 - 11.60: unverified
