@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-27 20:30 UTC
+- **Launcher5**: v2.5.25 -> v2.5.27 - 11.60: unverified
+- **NeoEnabler**: v0.9.0-experimental -> v0.8.1 - 11.60: yes
+- **ps5upload**: v14.0.11 -> v14.0.12 - 11.60: unverified
+- **ps5debug-NG**: 1.3.4 -> 1.3.5 - 11.60: likely
+- **PoorDS4**: v0.3.1-beta.6 -> v0.3.1-beta.7 (pre-release) - 11.60: yes
+
 ## 2026-12-27 15:59 UTC
 - **ps5upload**: v14.0.10 -> v14.0.11 - 11.60: unverified
 - **ps5-dump-forge**: v0.7.2 -> v0.7.3 - 11.60: unverified
