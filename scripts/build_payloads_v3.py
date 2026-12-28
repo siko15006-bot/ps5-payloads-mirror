@@ -21,6 +21,7 @@ TOKEN = os.environ.get("GITHUB_TOKEN")
 #           "unverified" = project does not state firmware support (test before relying on it)
 # name -> (owner/repo, category, fw_11_60, fw_note)
 REPOS = {
+ "GTA VI - تعريب عامي": ("re4re43/GTAVIAR", "Utilities & Tools", "unverified", "Official-release link only; tested by publisher on newer firmware; Ahmed expects 11.60 support, not independently verified."),
  "etaHEN":                  ("etaHEN/etaHEN", "System & Jailbreak", "likely", "Release page states no range; scene guide: Relapse chain 7.00-13.60 runs etaHEN"),
  "PS5-HomeScreenManager": ("lazyboy6791/PS5HomeScreenManager", "Utilities & Tools", "unverified", "Home screen folders, tiles, wallpapers and music. No 11.60 test stated"),
  "Launcher5": ("cedsaill3/Launcher5", "Utilities & Tools", "unverified", "Controller-friendly game library/launcher with cover flow and themes. No 11.60 test stated"),
@@ -87,6 +88,7 @@ REPOS = {
 
 # per-payload asset regex overrides (otherwise: first .elf, then .bin, then .zip)
 ASSET_RE = {
+ "GTA VI - تعريب عامي": r"^GTA_VI_AR14_3amy\.elf$",
  "zftpd": r"zhttp.*\.elf$",
  "ShadowMountPlus": r"\.zip$",
  "WebKit-Autoloader-Installer": r"installer.*\.elf$",
@@ -117,6 +119,8 @@ ASSET_RE = {
  "FGG-PlayPods": r"^fgg-playpods.*\.elf$",
 }
 EXTRACT = {"ShadowMountPlus": "shadowmountplus.elf"}
+# The publisher permits sharing official links but forbids redistribution.
+DIRECT_ONLY = {"GTA VI - تعريب عامي": "GTAVIAR_3amy"}
 # fixed descriptions (when the release body is not a usable one-liner)
 DESC = {"Save-BKP": "Backs up save games to an exFAT USB when a game closes. Web dashboard on port 9088 (no login)."}
 
@@ -184,7 +188,23 @@ def main():
             if not rel: raise RuntimeError("no release found")
             reuse = (p and not args.force and p.get("version") == rel["tag_name"] and p.get("checksum")
                      and (not args.mirror_base or p.get("url", "").startswith(args.mirror_base.rstrip("/") + "/")))
-            if reuse:
+            if name in DIRECT_ONLY:
+                asset = pick_asset(name, rel["assets"])
+                if not asset: raise RuntimeError("no matching official link-only asset")
+                direct = f"https://github.com/{repo}/releases/download/{rel['tag_name']}/{asset['name']}"
+                digest = asset.get("digest") or ""
+                if asset.get("browser_download_url") != direct or not re.fullmatch(r"sha256:[0-9a-f]{64}", digest):
+                    raise RuntimeError("official link or publisher checksum unverified")
+                entry = dict(old)
+                entry.update({
+                    "name": name, "filename": f"{DIRECT_ONLY[name]}_{rel['tag_name']}.elf",
+                    "url": direct, "source": source_url(repo), "source_direct": direct,
+                    "version": rel["tag_name"], "last_update": rel["published_at"][:10],
+                    "category": cat, "checksum": digest[7:], "prerelease": bool(rel.get("prerelease")),
+                    "description": "Arabic colloquial translation for GTA VI; direct official download only; no mirror.",
+                })
+                status = "NEW" if not p else ("unchanged" if p == entry else f"UPDATED {p.get('version')} -> {rel['tag_name']}")
+            elif reuse:
                 entry = dict(p); status = "unchanged"
             else:
                 asset = pick_asset(name, rel["assets"])
