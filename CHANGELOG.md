@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-28 07:55 UTC
+- **ps5upload**: v14.0.13 -> v14.0.14 - 11.60: unverified
+- **ps5-linux-loader**: v2.5 -> v2.6 - 11.60: unverified
+
 ## 2026-12-28 00:51 UTC
 - **ps5upload**: v14.0.12 -> v14.0.13 - 11.60: unverified
 
