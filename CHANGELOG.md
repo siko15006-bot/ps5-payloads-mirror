@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-28 18:50 UTC
+- **NeoEnabler**: v0.8.1 -> v0.9.0-experimental.2 (pre-release) - 11.60: yes
+
 ## 2026-12-28 12:46 UTC
 - NEW **GTA VI - تعريب عامي** 600 - 11.60: unverified
 - **zftpd**: v1.9.0-beta.3 -> v1.9.0-beta.4 (pre-release) - 11.60: unverified
