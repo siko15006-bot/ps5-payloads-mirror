@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-28 12:46 UTC
+- NEW **GTA VI - تعريب عامي** 600 - 11.60: unverified
+- **zftpd**: v1.9.0-beta.3 -> v1.9.0-beta.4 (pre-release) - 11.60: unverified
+- **ps5-patchdl**: v0.3.19 -> v0.3.20 - 11.60: yes
+
 ## 2026-12-28 07:55 UTC
 - **ps5upload**: v14.0.13 -> v14.0.14 - 11.60: unverified
 - **ps5-linux-loader**: v2.5 -> v2.6 - 11.60: unverified
