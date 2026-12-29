@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-29 02:16 UTC
+- **pldmgr**: v0.6.6 -> v0.6.7 - 11.60: likely
+- **WebKit-Autoloader-Installer**: v0.9.1-pre-8736bec -> v0.9.1 - 11.60: yes
+- **zftpd**: v1.9.0-beta.4 -> v1.9.0-beta.5 (pre-release) - 11.60: unverified
+- **PKG-Manager**: v1.5.1 -> v1.5.2 - 11.60: unverified
+
 ## 2026-12-28 18:50 UTC
 - **NeoEnabler**: v0.8.1 -> v0.9.0-experimental.2 (pre-release) - 11.60: yes
 
