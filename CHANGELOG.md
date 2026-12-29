@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-29 18:40 UTC
+- **onionHEN**: v1.0.0-beta9 -> v1.1.0 - 11.60: yes
+- **zftpd**: v1.9.0-beta.5 -> v1.9.0-beta.6 (pre-release) - 11.60: unverified
+- **ps5-date-time-sync**: v1.0.0 -> v1.1.0 - 11.60: unverified
+
 ## 2026-12-29 10:42 UTC
 - **ps5upload**: v14.0.14 -> v14.0.15 - 11.60: unverified
 
