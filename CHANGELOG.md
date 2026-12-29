@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-29 10:42 UTC
+- **ps5upload**: v14.0.14 -> v14.0.15 - 11.60: unverified
+
 ## 2026-12-29 02:16 UTC
 - **pldmgr**: v0.6.6 -> v0.6.7 - 11.60: likely
 - **WebKit-Autoloader-Installer**: v0.9.1-pre-8736bec -> v0.9.1 - 11.60: yes
