@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-30 00:19 UTC
+- **NeoEnabler**: v0.9.0-experimental.2 -> v0.9.0 - 11.60: yes
+- **ps4mount**: v0.8.0 -> v0.8.1 - 11.60: yes
+- **ps5upload**: v14.0.15 -> v14.0.17 - 11.60: unverified
+- **PS5-Suite**: v8.2.2 -> v8.3.0 - 11.60: unverified
+
 ## 2026-12-29 18:40 UTC
 - **onionHEN**: v1.0.0-beta9 -> v1.1.0 - 11.60: yes
 - **zftpd**: v1.9.0-beta.5 -> v1.9.0-beta.6 (pre-release) - 11.60: unverified
