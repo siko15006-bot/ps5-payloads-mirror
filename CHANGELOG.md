@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-30 21:57 UTC
+- **NeoEnabler**: v0.9.0 -> v0.9.1 - 11.60: yes
+- **Kraken-Mount**: v0.6.4 -> v0.6.5 - 11.60: unverified
+
 ## 2026-12-30 15:57 UTC
 - **ps5-web-file-manager**: v1.18 -> v1.19 - 11.60: yes
 - **ps5upload**: v14.0.19 -> v14.0.20 - 11.60: unverified
