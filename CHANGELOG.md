@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-30 15:57 UTC
+- **ps5-web-file-manager**: v1.18 -> v1.19 - 11.60: yes
+- **ps5upload**: v14.0.19 -> v14.0.20 - 11.60: unverified
+- **zftpd**: v1.9.0-beta.6 -> v1.9.0 - 11.60: unverified
+
 ## 2026-12-30 07:46 UTC
 - **ps5upload**: v14.0.17 -> v14.0.19 (pre-release) - 11.60: unverified
 
