@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-30 07:46 UTC
+- **ps5upload**: v14.0.17 -> v14.0.19 (pre-release) - 11.60: unverified
+
 ## 2026-12-30 00:19 UTC
 - **NeoEnabler**: v0.9.0-experimental.2 -> v0.9.0 - 11.60: yes
 - **ps4mount**: v0.8.0 -> v0.8.1 - 11.60: yes
