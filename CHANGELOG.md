@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-31 18:34 UTC
+- **PS5-Control-Hub**: v0.26 -> v0.29 - 11.60: likely
+- **PS5-Suite**: v8.3.0 -> v8.3.4 - 11.60: unverified
+- **ps5-patchdl**: v0.3.20 -> v0.3.21 - 11.60: yes
+
 ## 2026-12-31 10:28 UTC
 - **ps5upload**: v14.0.20 -> v14.0.21 - 11.60: unverified
 
