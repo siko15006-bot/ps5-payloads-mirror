@@ -1,5 +1,8 @@
 # Changelog
 
+## 2027-01-01 22:38 UTC
+- **ps5upload**: v14.0.25 -> v14.0.26 - 11.60: unverified
+
 ## 2027-01-01 16:31 UTC
 - **NeoEnabler**: v0.9.1 -> v0.9.2 - 11.60: yes
 - **ps5upload**: v14.0.23 -> v14.0.25 - 11.60: unverified
