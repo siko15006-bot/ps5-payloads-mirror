@@ -1,5 +1,11 @@
 # Changelog
 
+## 2027-01-01 16:31 UTC
+- **NeoEnabler**: v0.9.1 -> v0.9.2 - 11.60: yes
+- **ps5upload**: v14.0.23 -> v14.0.25 - 11.60: unverified
+- **ps5-dump-forge**: v0.7.3 -> v0.7.4 - 11.60: unverified
+- **ps5-patchdl**: v0.3.21 -> v0.3.22 - 11.60: yes
+
 ## 2027-01-01 08:00 UTC
 - **ps5upload**: v14.0.22 -> v14.0.23 - 11.60: unverified
 
