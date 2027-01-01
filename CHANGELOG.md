@@ -1,5 +1,8 @@
 # Changelog
 
+## 2027-01-01 08:00 UTC
+- **ps5upload**: v14.0.22 -> v14.0.23 - 11.60: unverified
+
 ## 2027-01-01 00:12 UTC
 - **ps5upload**: v14.0.21 -> v14.0.22 - 11.60: unverified
 
