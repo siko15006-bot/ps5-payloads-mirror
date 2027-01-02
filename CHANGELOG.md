@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027-01-02 11:15 UTC
+- **PS5-HomeScreenManager**: v2.5 -> v2.6 - 11.60: unverified
+- **nexHEN**: v1.50 -> v2.00 - 11.60: unverified
+
 ## 2027-01-01 22:38 UTC
 - **ps5upload**: v14.0.25 -> v14.0.26 - 11.60: unverified
 
